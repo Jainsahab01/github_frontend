@@ -1,0 +1,31 @@
+#dashboard {
+  display: flex;
+  width: 1080px;
+  justify-content: space-between;
+}
+h5{
+  color:rgb(83, 83, 86)
+}
+#repoids {
+  cursor: pointer;
+  color: blue;
+}
+
+ ul li {
+  text-decoration: none;
+  margin: 5px;
+ 
+}
+
+h4{
+  cursor: pointer;
+}
+
+#box {
+  background-color: bisque;
+  margin: 5px;
+  padding: 10px;
+}
+#alluser {
+   color: brown;
+}

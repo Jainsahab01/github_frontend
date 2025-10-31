@@ -1,0 +1,34 @@
+ 
+.single{
+    background-color: aquamarine;
+    padding: 5px;     
+     
+    margin: 5px;
+}
+button {
+    cursor: pointer;
+    background-color: red;
+}
+#green {
+      background-color: green;
+      color: white;
+
+}
+#blue {
+    background-color: blue;
+}
+#unique {
+   
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    cursor:pointer;
+}
+
+#thar {
+    display: inline-block;
+    cursor: pointer;
+}
